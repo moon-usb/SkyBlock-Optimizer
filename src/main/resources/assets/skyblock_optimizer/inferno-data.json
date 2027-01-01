@@ -1,0 +1,775 @@
+{
+  "reviewedAt": "2026-10-05",
+  "commit": "178a56814d23622c58bd5fb1985b06561f03cfc2",
+  "tiers": [
+    {
+      "tier": 1,
+      "seconds": 1013,
+      "storage": 64,
+      "apexCount": 1
+    },
+    {
+      "tier": 2,
+      "seconds": 982,
+      "storage": 192,
+      "apexCount": 1
+    },
+    {
+      "tier": 3,
+      "seconds": 950,
+      "storage": 192,
+      "apexCount": 1
+    },
+    {
+      "tier": 4,
+      "seconds": 919,
+      "storage": 384,
+      "apexCount": 1
+    },
+    {
+      "tier": 5,
+      "seconds": 886,
+      "storage": 384,
+      "apexCount": 1
+    },
+    {
+      "tier": 6,
+      "seconds": 855,
+      "storage": 576,
+      "apexCount": 1
+    },
+    {
+      "tier": 7,
+      "seconds": 823,
+      "storage": 576,
+      "apexCount": 1
+    },
+    {
+      "tier": 8,
+      "seconds": 792,
+      "storage": 768,
+      "apexCount": 1
+    },
+    {
+      "tier": 9,
+      "seconds": 760,
+      "storage": 768,
+      "apexCount": 1
+    },
+    {
+      "tier": 10,
+      "seconds": 728,
+      "storage": 960,
+      "apexCount": 2
+    },
+    {
+      "tier": 11,
+      "seconds": 697,
+      "storage": 960,
+      "apexCount": 2
+    }
+  ],
+  "fuels": {
+    "INFERNO_FUEL_BLAZE_ROD": {
+      "multiplier": 10,
+      "specialty": "Blaze Rod",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_FUEL_CRUDE_GABAGOOL": {
+      "multiplier": 10,
+      "specialty": "Crude Gabagool",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_FUEL_GLOWSTONE_DUST": {
+      "multiplier": 10,
+      "specialty": "Glowstone Dust",
+      "min": 2,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_FUEL_MAGMA_CREAM": {
+      "multiplier": 10,
+      "specialty": "Magma Cream",
+      "min": 1,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_FUEL_NETHER_STALK": {
+      "multiplier": 10,
+      "specialty": "Nether Wart",
+      "min": 3,
+      "max": 7,
+      "hours": 24
+    },
+    "INFERNO_HEAVY_CRUDE_GABAGOOL": {
+      "multiplier": 15,
+      "specialty": "Crude Gabagool",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_HEAVY_BLAZE_ROD": {
+      "multiplier": 15,
+      "specialty": "Blaze Rod",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_HEAVY_GLOWSTONE_DUST": {
+      "multiplier": 15,
+      "specialty": "Glowstone Dust",
+      "min": 2,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_HEAVY_MAGMA_CREAM": {
+      "multiplier": 15,
+      "specialty": "Magma Cream",
+      "min": 1,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_HYPERGOLIC_BLAZE_ROD": {
+      "multiplier": 20,
+      "specialty": "Blaze Rod",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_HEAVY_NETHER_STALK": {
+      "multiplier": 15,
+      "specialty": "Nether Wart",
+      "min": 3,
+      "max": 7,
+      "hours": 24
+    },
+    "INFERNO_HYPERGOLIC_CRUDE_GABAGOOL": {
+      "multiplier": 20,
+      "specialty": "Crude Gabagool",
+      "min": 1,
+      "max": 1,
+      "hours": 24
+    },
+    "INFERNO_HYPERGOLIC_MAGMA_CREAM": {
+      "multiplier": 20,
+      "specialty": "Magma Cream",
+      "min": 1,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_HYPERGOLIC_GLOWSTONE_DUST": {
+      "multiplier": 20,
+      "specialty": "Glowstone Dust",
+      "min": 2,
+      "max": 3,
+      "hours": 24
+    },
+    "INFERNO_HYPERGOLIC_NETHER_STALK": {
+      "multiplier": 20,
+      "specialty": "Nether Wart",
+      "min": 3,
+      "max": 7,
+      "hours": 24
+    }
+  },
+  "recipes": {
+    "REHEATED_GUMMY_POLAR_BEAR": {
+      "output": "REHEATED_GUMMY_POLAR_BEAR",
+      "quantity": 1,
+      "inputs": {
+        "CHILI_PEPPER": 4,
+        "ENCHANTED_SLIME_BALL": 4,
+        "ENCHANTED_SNOW_BLOCK": 4
+      }
+    },
+    "BEACON_1": {
+      "output": "BEACON_1",
+      "quantity": 1,
+      "inputs": {
+        "GLASS": 5,
+        "STARFALL": 64,
+        "ENCHANTED_MITHRIL": 192
+      }
+    },
+    "CAPSAICIN_EYEDROPS_NO_CHARGES": {
+      "output": "CAPSAICIN_EYEDROPS_NO_CHARGES",
+      "quantity": 3,
+      "inputs": {
+        "CHILI_PEPPER": 4,
+        "EXPORTABLE_CARROTS": 128,
+        "ENCHANTED_CARROT": 128,
+        "WATER_HYDRA_HEAD": 1
+      }
+    },
+    "FLYCATCHER_UPGRADE": {
+      "output": "FLYCATCHER_UPGRADE",
+      "quantity": 1,
+      "inputs": {
+        "TARANTULA_SILK": 102,
+        "FLY_SWATTER": 1
+      }
+    },
+    "HEAVY_GABAGOOL": {
+      "output": "HEAVY_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "FUEL_GABAGOOL": 24,
+        "SULPHURIC_COAL": 1
+      }
+    },
+    "HYPERGOLIC_GABAGOOL": {
+      "output": "HYPERGOLIC_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "HEAVY_GABAGOOL": 12,
+        "SULPHURIC_COAL": 1
+      }
+    },
+    "INFERNO_APEX": {
+      "output": "INFERNO_APEX",
+      "quantity": 1,
+      "inputs": {
+        "INFERNO_VERTEX": 64,
+        "MOLTEN_POWDER": 64,
+        "HYPERGOLIC_IONIZED_CERAMICS": 16
+      }
+    },
+    "INFERNO_FUEL_BLAZE_ROD": {
+      "output": "INFERNO_FUEL_BLAZE_ROD",
+      "quantity": 1,
+      "inputs": {
+        "BLAZE_ROD_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "FUEL_GABAGOOL": 1
+      }
+    },
+    "INFERNO_FUEL_CRUDE_GABAGOOL": {
+      "output": "INFERNO_FUEL_CRUDE_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "CRUDE_GABAGOOL_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "FUEL_GABAGOOL": 1
+      }
+    },
+    "INFERNO_FUEL_GLOWSTONE_DUST": {
+      "output": "INFERNO_FUEL_GLOWSTONE_DUST",
+      "quantity": 1,
+      "inputs": {
+        "GLOWSTONE_DUST_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "FUEL_GABAGOOL": 1
+      }
+    },
+    "INFERNO_FUEL_MAGMA_CREAM": {
+      "output": "INFERNO_FUEL_MAGMA_CREAM",
+      "quantity": 1,
+      "inputs": {
+        "MAGMA_CREAM_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "FUEL_GABAGOOL": 1
+      }
+    },
+    "INFERNO_FUEL_NETHER_STALK": {
+      "output": "INFERNO_FUEL_NETHER_STALK",
+      "quantity": 1,
+      "inputs": {
+        "NETHER_STALK_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "FUEL_GABAGOOL": 1
+      }
+    },
+    "INFERNO_GENERATOR_10": {
+      "output": "INFERNO_GENERATOR_10",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 256,
+        "INFERNO_VERTEX": 48,
+        "INFERNO_GENERATOR_9": 1
+      }
+    },
+    "INFERNO_GENERATOR_1": {
+      "output": "INFERNO_GENERATOR_1",
+      "quantity": 1,
+      "inputs": {
+        "DERELICT_ASHE": 80,
+        "BLAZE_GENERATOR_1": 1
+      }
+    },
+    "INFERNO_GENERATOR_11": {
+      "output": "INFERNO_GENERATOR_11",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 256,
+        "INFERNO_APEX": 1,
+        "INFERNO_VERTEX": 48,
+        "INFERNO_GENERATOR_10": 1,
+        "INFERNO_GENERATOR_8": 1
+      }
+    },
+    "INFERNO_GENERATOR_2": {
+      "output": "INFERNO_GENERATOR_2",
+      "quantity": 1,
+      "inputs": {
+        "DERELICT_ASHE": 320,
+        "INFERNO_GENERATOR_1": 1
+      }
+    },
+    "INFERNO_GENERATOR_4": {
+      "output": "INFERNO_GENERATOR_4",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 16,
+        "INFERNO_GENERATOR_3": 1
+      }
+    },
+    "INFERNO_GENERATOR_5": {
+      "output": "INFERNO_GENERATOR_5",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 32,
+        "INFERNO_GENERATOR_4": 1
+      }
+    },
+    "INFERNO_GENERATOR_3": {
+      "output": "INFERNO_GENERATOR_3",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 8,
+        "INFERNO_GENERATOR_2": 1
+      }
+    },
+    "INFERNO_GENERATOR_6": {
+      "output": "INFERNO_GENERATOR_6",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 64,
+        "INFERNO_GENERATOR_5": 1
+      }
+    },
+    "INFERNO_GENERATOR_7": {
+      "output": "INFERNO_GENERATOR_7",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 128,
+        "INFERNO_GENERATOR_6": 1
+      }
+    },
+    "INFERNO_GENERATOR_8": {
+      "output": "INFERNO_GENERATOR_8",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 256,
+        "INFERNO_GENERATOR_7": 1
+      }
+    },
+    "INFERNO_GENERATOR_9": {
+      "output": "INFERNO_GENERATOR_9",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 256,
+        "INFERNO_VERTEX": 16,
+        "INFERNO_GENERATOR_8": 1
+      }
+    },
+    "INFERNO_HEAVY_CRUDE_GABAGOOL": {
+      "output": "INFERNO_HEAVY_CRUDE_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "CRUDE_GABAGOOL_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HEAVY_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HEAVY_BLAZE_ROD": {
+      "output": "INFERNO_HEAVY_BLAZE_ROD",
+      "quantity": 1,
+      "inputs": {
+        "BLAZE_ROD_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HEAVY_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HEAVY_GLOWSTONE_DUST": {
+      "output": "INFERNO_HEAVY_GLOWSTONE_DUST",
+      "quantity": 1,
+      "inputs": {
+        "GLOWSTONE_DUST_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HEAVY_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HEAVY_MAGMA_CREAM": {
+      "output": "INFERNO_HEAVY_MAGMA_CREAM",
+      "quantity": 1,
+      "inputs": {
+        "MAGMA_CREAM_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HEAVY_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HYPERGOLIC_BLAZE_ROD": {
+      "output": "INFERNO_HYPERGOLIC_BLAZE_ROD",
+      "quantity": 1,
+      "inputs": {
+        "BLAZE_ROD_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HYPERGOLIC_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HEAVY_NETHER_STALK": {
+      "output": "INFERNO_HEAVY_NETHER_STALK",
+      "quantity": 1,
+      "inputs": {
+        "NETHER_STALK_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HEAVY_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HYPERGOLIC_CRUDE_GABAGOOL": {
+      "output": "INFERNO_HYPERGOLIC_CRUDE_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "CRUDE_GABAGOOL_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HYPERGOLIC_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HYPERGOLIC_MAGMA_CREAM": {
+      "output": "INFERNO_HYPERGOLIC_MAGMA_CREAM",
+      "quantity": 1,
+      "inputs": {
+        "MAGMA_CREAM_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HYPERGOLIC_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HYPERGOLIC_GLOWSTONE_DUST": {
+      "output": "INFERNO_HYPERGOLIC_GLOWSTONE_DUST",
+      "quantity": 1,
+      "inputs": {
+        "GLOWSTONE_DUST_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HYPERGOLIC_GABAGOOL": 1
+      }
+    },
+    "INFERNO_HYPERGOLIC_NETHER_STALK": {
+      "output": "INFERNO_HYPERGOLIC_NETHER_STALK",
+      "quantity": 1,
+      "inputs": {
+        "NETHER_STALK_DISTILLATE": 6,
+        "INFERNO_FUEL_BLOCK": 2,
+        "HYPERGOLIC_GABAGOOL": 1
+      }
+    },
+    "INFERNO_ROD": {
+      "output": "INFERNO_ROD",
+      "quantity": 1,
+      "inputs": {
+        "MAGMA_FISH_GOLD": 16,
+        "MAGMA_ROD": 1
+      }
+    },
+    "INFERNO_VERTEX": {
+      "output": "INFERNO_VERTEX",
+      "quantity": 1,
+      "inputs": {
+        "MOLTEN_POWDER": 64,
+        "HYPERGOLIC_IONIZED_CERAMICS": 6
+      }
+    },
+    "MINION_EXPANDER": {
+      "output": "MINION_EXPANDER",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_QUARTZ": 16,
+        "ENCHANTED_REDSTONE": 2
+      }
+    },
+    "MITHRIL_INFUSION": {
+      "output": "MITHRIL_INFUSION",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_MITHRIL": 512,
+        "MAGMA_BUCKET": 1
+      }
+    },
+    "VERY_CRUDE_GABAGOOL": {
+      "output": "VERY_CRUDE_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "CRUDE_GABAGOOL": 192
+      }
+    },
+    "BLAZE_GENERATOR_1": {
+      "output": "BLAZE_GENERATOR_1",
+      "quantity": 1,
+      "inputs": {
+        "BLAZE_ROD": 80,
+        "WOOD_SWORD": 1
+      }
+    },
+    "MOLTEN_POWDER": {
+      "output": "MOLTEN_POWDER",
+      "quantity": 1,
+      "inputs": {
+        "DERELICT_ASHE": 128,
+        "AMALGAMATED_CRIMSONITE_NEW": 1
+      }
+    },
+    "FUEL_GABAGOOL": {
+      "output": "FUEL_GABAGOOL",
+      "quantity": 1,
+      "inputs": {
+        "CRUDE_GABAGOOL": 24,
+        "SULPHURIC_COAL": 1
+      }
+    },
+    "FUEL_GABAGOOL_ALT_1": {
+      "output": "FUEL_GABAGOOL",
+      "quantity": 8,
+      "inputs": {
+        "SULPHURIC_COAL": 8,
+        "VERY_CRUDE_GABAGOOL": 1
+      }
+    },
+    "SUPER_COMPACTOR_3000": {
+      "output": "SUPER_COMPACTOR_3000",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_COBBLESTONE": 224,
+        "COMPACTOR": 1,
+        "ENCHANTED_REDSTONE": 32
+      }
+    },
+    "STUFFED_CHILI_PEPPER": {
+      "output": "STUFFED_CHILI_PEPPER",
+      "quantity": 1,
+      "inputs": {
+        "CHILI_PEPPER": 160
+      }
+    },
+    "ENCHANTED_BLAZE_POWDER": {
+      "output": "ENCHANTED_BLAZE_POWDER",
+      "quantity": 1,
+      "inputs": {
+        "BLAZE_ROD": 160
+      }
+    },
+    "ENCHANTED_MAGMA_CREAM": {
+      "output": "ENCHANTED_MAGMA_CREAM",
+      "quantity": 1,
+      "inputs": {
+        "MAGMA_CREAM": 160
+      }
+    },
+    "ENCHANTED_BLAZE_ROD": {
+      "output": "ENCHANTED_BLAZE_ROD",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_BLAZE_POWDER": 160
+      }
+    },
+    "ENCHANTED_NETHER_STALK": {
+      "output": "ENCHANTED_NETHER_STALK",
+      "quantity": 1,
+      "inputs": {
+        "NETHER_STALK": 160
+      }
+    },
+    "ENCHANTED_GLOWSTONE": {
+      "output": "ENCHANTED_GLOWSTONE",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_GLOWSTONE_DUST": 160
+      }
+    },
+    "ENCHANTED_GLOWSTONE_DUST": {
+      "output": "ENCHANTED_GLOWSTONE_DUST",
+      "quantity": 1,
+      "inputs": {
+        "GLOWSTONE_DUST": 160
+      }
+    },
+    "SULPHURIC_COAL": {
+      "output": "SULPHURIC_COAL",
+      "quantity": 4,
+      "inputs": {
+        "ENCHANTED_COAL": 12,
+        "ENCHANTED_SULPHUR": 1
+      }
+    },
+    "ENCHANTMENT_CAYENNE_4": {
+      "output": "ENCHANTMENT_CAYENNE_4",
+      "quantity": 1,
+      "inputs": {
+        "CHILI_PEPPER": 32,
+        "ENCHANTED_IRON_BLOCK": 4,
+        "WOOD_SINGULARITY": 1
+      }
+    },
+    "ENTROPY_SUPPRESSOR": {
+      "output": "ENTROPY_SUPPRESSOR",
+      "quantity": 1,
+      "inputs": {
+        "CHILI_PEPPER": 32,
+        "HEAVY_GABAGOOL": 16,
+        "KELVIN_INVERTER": 4
+      }
+    },
+    "JALAPENO_BOOK": {
+      "output": "JALAPENO_BOOK",
+      "quantity": 1,
+      "inputs": {
+        "ENCHANTED_PAPER": 3,
+        "STUFFED_CHILI_PEPPER": 1
+      }
+    },
+    "SCOVILLE_BELT": {
+      "output": "SCOVILLE_BELT",
+      "quantity": 1,
+      "inputs": {
+        "COMPACT_OOZE": 20,
+        "REKINDLED_EMBER_FRAGMENT": 5
+      }
+    },
+    "ENCHANTMENT_TABASCO_2": {
+      "output": "ENCHANTMENT_TABASCO_2",
+      "quantity": 1,
+      "inputs": {
+        "CHILI_PEPPER": 32,
+        "KUUDRA_TEETH": 3
+      }
+    },
+    "SCOURGE_CLOAK": {
+      "output": "SCOURGE_CLOAK",
+      "quantity": 1,
+      "inputs": {
+        "MUTATED_BLAZE_ASHES": 20,
+        "COMPACT_OOZE": 20,
+        "REKINDLED_EMBER_FRAGMENT": 5
+      }
+    },
+    "ENCHANTMENT_ULTIMATE_HABANERO_TACTICS_4": {
+      "output": "ENCHANTMENT_ULTIMATE_HABANERO_TACTICS_4",
+      "quantity": 1,
+      "inputs": {
+        "STUFFED_CHILI_PEPPER": 4,
+        "ENCHANTED_HUGE_MUSHROOM_1": 28,
+        "ENCHANTED_RABBIT_HIDE": 16,
+        "PLASMA": 4
+      }
+    }
+  },
+  "names": {
+    "REHEATED_GUMMY_POLAR_BEAR": "Re-heated Gummy Polar Bear",
+    "BEACON_3": "Beacon III",
+    "BEACON_1": "Beacon I",
+    "BEACON_2": "Beacon II",
+    "BEACON_4": "Beacon IV",
+    "BEACON_5": "Beacon V",
+    "BLAZE_ROD_DISTILLATE": "Blaze Rod Distillate",
+    "CRUDE_GABAGOOL_DISTILLATE": "Gabagool Distillate",
+    "CAPSAICIN_EYEDROPS": "Capsaicin Eyedrops",
+    "CAPSAICIN_EYEDROPS_NO_CHARGES": "Capsaicin Eyedrops",
+    "FLYCATCHER_UPGRADE": "Flycatcher",
+    "FREE_WILL": "Free Will",
+    "FREE_WILL_REFUND": "Free Will (Refund)",
+    "FUEL_GABAGOOL": "Fuel Gabagool",
+    "GLOWSTONE_DUST_DISTILLATE": "Glowstone Distillate",
+    "HEAVY_GABAGOOL": "Heavy Gabagool",
+    "HYPERGOLIC_GABAGOOL": "Hypergolic Gabagool",
+    "INFERNO_APEX": "Inferno Apex",
+    "INFERNO_DEMONLORD_1_BOSS": "Inferno Demonlord I (Boss)",
+    "INFERNO_DEMONLORD_2_BOSS": "Inferno Demonlord II (Boss)",
+    "INFERNO_DEMONLORD_3_BOSS": "Inferno Demonlord III (Boss)",
+    "INFERNO_DEMONLORD_4_BOSS": "Inferno Demonlord IV (Boss)",
+    "INFERNO_FUEL_BLAZE_ROD": "Inferno Minion Fuel",
+    "INFERNO_FUEL_BLOCK": "Inferno Fuel Block",
+    "INFERNO_FUEL_CRUDE_GABAGOOL": "Inferno Minion Fuel",
+    "INFERNO_FUEL_GLOWSTONE_DUST": "Inferno Minion Fuel",
+    "INFERNO_FUEL_MAGMA_CREAM": "Inferno Minion Fuel",
+    "INFERNO_FUEL_NETHER_STALK": "Inferno Minion Fuel",
+    "INFERNO_GENERATOR_10": "Inferno Minion X",
+    "INFERNO_GENERATOR_1": "Inferno Minion I",
+    "INFERNO_GENERATOR_11": "Inferno Minion XI",
+    "INFERNO_GENERATOR_2": "Inferno Minion II",
+    "INFERNO_GENERATOR_4": "Inferno Minion IV",
+    "INFERNO_GENERATOR_5": "Inferno Minion V",
+    "INFERNO_GENERATOR_3": "Inferno Minion III",
+    "INFERNO_GENERATOR_6": "Inferno Minion VI",
+    "INFERNO_GENERATOR_7": "Inferno Minion VII",
+    "INFERNO_GENERATOR_8": "Inferno Minion VIII",
+    "INFERNO_GENERATOR_9": "Inferno Minion IX",
+    "INFERNO_HEAVY_CRUDE_GABAGOOL": "Inferno Minion Fuel",
+    "INFERNO_HEAVY_BLAZE_ROD": "Inferno Minion Fuel",
+    "INFERNO_HEAVY_GLOWSTONE_DUST": "Inferno Minion Fuel",
+    "INFERNO_HEAVY_MAGMA_CREAM": "Inferno Minion Fuel",
+    "INFERNO_HYPERGOLIC_BLAZE_ROD": "Inferno Minion Fuel",
+    "INFERNO_HEAVY_NETHER_STALK": "Inferno Minion Fuel",
+    "INFERNO_HYPERGOLIC_CRUDE_GABAGOOL": "Inferno Minion Fuel",
+    "INFERNO_HYPERGOLIC_MAGMA_CREAM": "Inferno Minion Fuel",
+    "INFERNO_HYPERGOLIC_GLOWSTONE_DUST": "Inferno Minion Fuel",
+    "INFERNO_HYPERGOLIC_NETHER_STALK": "Inferno Minion Fuel",
+    "INFERNO_ROD": "Inferno Rod",
+    "INFERNO_VERTEX": "Inferno Vertex",
+    "MINION_EXPANDER": "Minion Expander",
+    "MAGMA_CREAM_DISTILLATE": "Magma Cream Distillate",
+    "MITHRIL_INFUSION": "Mithril Infusion",
+    "NETHER_STALK_DISTILLATE": "Nether Wart Distillate",
+    "POSTCARD": "Postcard",
+    "POWER_CRYSTAL": "Power Crystal",
+    "SCORCHED_POWER_CRYSTAL": "Scorched Power Crystal",
+    "SUPER_COMPACTOR_3000": "Super Compactor 3000",
+    "VERY_CRUDE_GABAGOOL": "Very Crude Gabagool",
+    "BLAZE_GENERATOR_1": "Blaze Minion I",
+    "MOLTEN_POWDER": "Molten Powder",
+    "AMALGAMATED_CRIMSONITE": "Amalgamated Crimsonite (Old)",
+    "HYPERGOLIC_IONIZED_CERAMICS": "Hypergolic Ionized Ceramics",
+    "STUFFED_CHILI_PEPPER": "Stuffed Chili Pepper",
+    "ENCHANTED_BLAZE_POWDER": "Enchanted Blaze Powder",
+    "ENCHANTED_MAGMA_CREAM": "Enchanted Magma Cream",
+    "ENCHANTED_BLAZE_ROD": "Enchanted Blaze Rod",
+    "ENCHANTED_NETHER_STALK": "Enchanted Nether Wart",
+    "ENCHANTED_GLOWSTONE": "Enchanted Glowstone",
+    "ENCHANTED_GLOWSTONE_DUST": "Enchanted Glowstone Dust",
+    "SULPHURIC_COAL": "Sulphuric Coal",
+    "ENCHANTMENT_CAYENNE_4": "Enchanted Book",
+    "ENTROPY_SUPPRESSOR": "Entropy Suppressor",
+    "ENCHANTMENT_CAYENNE_5": "Enchanted Book",
+    "JALAPENO_BOOK": "Jalapeno Book",
+    "SCOVILLE_BELT": "Scoville Belt",
+    "ENCHANTMENT_TABASCO_2": "Enchanted Book",
+    "SCOURGE_CLOAK": "Scourge Cloak",
+    "ENCHANTMENT_TABASCO_3": "Enchanted Book",
+    "ENCHANTMENT_ULTIMATE_HABANERO_TACTICS_4": "Enchanted Book",
+    "ENCHANTMENT_ULTIMATE_HABANERO_TACTICS_5": "Enchanted Book"
+  },
+  "rareDrops": [
+    {
+      "item": "CHILI_PEPPER",
+      "denominator": 136
+    },
+    {
+      "item": "INFERNO_VERTEX",
+      "denominator": 5950
+    },
+    {
+      "item": "INFERNO_APEX",
+      "denominator": 1309091
+    },
+    {
+      "item": "REAPER_PEPPER",
+      "denominator": 458182
+    },
+    {
+      "item": "GABAGOOL_THE_FISH",
+      "denominator": 3927273
+    }
+  ],
+  "maxSlots": 33
+}

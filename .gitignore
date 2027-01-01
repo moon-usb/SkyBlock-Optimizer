@@ -1,0 +1,22 @@
+# Local builds, game data and account settings
+/build/
+/run/
+/config/
+/logs/
+/crash-reports/
+/screenshots/
+*.jar
+*.class
+*.zip
+*.log
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store

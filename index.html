@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1220">
+<meta name="description" content="Explore SkyBlock Optimizer for Fabric 26.2. See the six tools and trace a shard price through the Java source.">
+<title>SkyBlock Optimizer · Explore the source</title>
+<link rel="icon" href="src/main/resources/assets/skyblock_optimizer/icon.png">
+<link rel="stylesheet" href="docs/site.css">
+</head>
+<body>
+<a class="skip" href="#code">Skip to the code</a>
+<header><nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top"><img width="36" height="36" src="src/main/resources/assets/skyblock_optimizer/icon.png" alt="">SkyOpt</a>
+  <div class="navlinks"><a href="#tools">Tools</a><a href="#code">Source</a><a href="#build">Build</a><a class="repo" href="#code" hidden>GitHub ↗</a></div>
+</nav></header>
+<main id="top" class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <div class="label">Fabric 26.2 <i></i> Java 25 <i></i> 0.2.0-beta.1</div>
+      <h1 id="title">SkyBlock<br><span>Optimizer</span></h1>
+      <p>Find a cheaper fusion, plan your Forge queue or pick a hunting spot. Open <code>/skyopt</code> in game and choose a tool.</p>
+      <div class="buttons"><a class="primary" href="#code">Explore the code <b>↓</b></a><a class="secondary" href="#build">Build the mod</a></div>
+    </div>
+    <div class="demo">
+      <div class="chooser" role="group" aria-label="Game screenshots">
+        <button aria-pressed="true" data-shot="shards">Buy or fuse</button>
+        <button aria-pressed="false" data-shot="echoes">Echoes</button>
+        <button aria-pressed="false" data-shot="runs">Saved runs</button>
+      </div>
+      <button class="shot" aria-label="Enlarge screenshot"><img id="sample" src="docs/images/shards.png" alt="Compare buying an Abyssal Lanternfish with fusing it from five Verdant and five Piranha shards" width="1280" height="960"><span aria-hidden="true">⤢</span></button>
+      <p aria-live="polite" id="caption">In this example, fusing saves <strong>19.85k coins</strong>.</p>
+    </div>
+  </section>
+  <section id="tools" aria-labelledby="title-tools">
+    <div class="label">Inside the client</div>
+    <h2 id="title-tools">Six tools. Where to start.</h2>
+    <p>Select a tool to jump straight into its Java file.</p>
+    <div class="toolgrid">
+      <a href="#file/ShardPlanner"><code>/skyopt shards</code><h3>Attributes</h3><span>Trace a buy or fuse decision.</span></a>
+      <a href="#file/ForgeBoard"><code>/skyopt forge</code><h3>Forge</h3><span>Follow a recipe down to the raw materials.</span></a>
+      <a href="#file/Procurement"><code>/skyopt inferno</code><h3>Inferno minions</h3><span>Compare crafting fuel with buying it.</span></a>
+      <a href="#file/FieldNotes"><code>/skyopt bestiary</code><h3>Bestiary</h3><span>Turn recent kills into time estimates.</span></a>
+      <a href="#file/TrophySpot"><code>/skyopt trophies</code><h3>Trophy spots</h3><span>Find fish and frog habitat overlaps.</span></a>
+      <a href="#file/BazaarClient"><code>/skyopt bazaar</code><h3>Bazaar</h3><span>See how SkyOpt reads market prices.</span></a>
+    </div>
+  </section>
+  <section id="code" aria-labelledby="title-code">
+    <div class="label">34 client files <i></i> 2 test files</div>
+    <h2 id="title-code">Read the source</h2>
+    <p>Follow one shard from the chat command to the final shopping list.</p>
+    <div class="steps">
+      <a href="#file/PublicClient/30">1 &nbsp; Command</a>
+      <a href="#file/PublicScreen/156">2 &nbsp; Selection</a>
+      <a href="#file/PublicTasks/82">3 &nbsp; Worker</a>
+      <a href="#file/ShardPlanner/517">4 &nbsp; Planner</a>
+      <a href="#file/PublicTools/335">5 &nbsp; Result</a>
+    </div>
+    <div class="explorer">
+      <aside><input type="search" id="search" placeholder="Find a Java file" aria-label="Find a Java file" autocomplete="off" spellcheck="false">
+        <div id="files" aria-label="Java sources"></div>
+      </aside>
+      <div class="editor">
+        <div class="bar"><strong id="filename">PublicClient.java</strong><span id="lines"></span><button id="wrap" aria-pressed="false" title="Wrap long lines">Wrap</button><a id="ghfile" hidden>GitHub ↗</a></div>
+        <pre id="source" tabindex="0" aria-label="Source listing"><code>Loading Java…</code></pre>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to browse code here, or open the files directly under src/main/java/dev/skyblockoptimizer.</noscript>
+  </section>
+  <section id="build" aria-labelledby="title-build">
+    <div class="label">From source</div>
+    <h2 id="title-build">Build the beta</h2>
+    <p>Use JDK 25 and Python 3.10 or newer. In the source folder, run</p>
+    <pre class="command"><code>python tools/build.py</code></pre>
+    <p>The first build downloads pinned dependencies. Tests run against the finished JAR using sample markets. Find the result in <code>build/libs/</code>.</p>
+    <p>To play, put one copy of the mod in a Fabric 26.2 instance with Fabric API and Loader 0.20.1 or later. All trades stay in your hands.</p>
+    <details><summary>Credits and acknowledgments</summary>
+      <p>This all wouldn't be possible without the help of these lovely creators.</p>
+      <p>FrostingShadow created Shard Profits and inspired the saved run comparison. SkyOpt uses its own read-only importer. Thanks to Moulberry and the NotEnoughUpdates team, Campion and the SkyShards team, SkyHanni, hannibal2, Prismanic_, the community map authors, the Hypixel SkyBlock Wiki contributors and Fabric.</p>
+      <p>See CREDITS.md and the notices under src/main/resources in the source archive for individual contributions and licenses.</p>
+    </details>
+  </section>
+</main>
+<footer><div class="wrap">SkyBlock Optimizer · An independent community project. Unaffiliated with Hypixel, Mojang or Microsoft.</div></footer>
+<dialog aria-label="Enlarged game screenshot"><button id="close" aria-label="Close screenshot">×</button><img id="large" alt=""></dialog>
+<script src="docs/site.js"></script>
+</body>
+</html>

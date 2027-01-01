@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "skyblock_optimizer",
+  "version": "0.2.0-beta.1",
+  "name": "SkyBlock Optimizer",
+  "description": "Compare Forge and Inferno costs, explore Echo bonuses and reprice saved shard grinds, and plan hunts and trophy routes with /skyopt.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.skyblockoptimizer.PublicClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/skyblock_optimizer/icon.png"
+}

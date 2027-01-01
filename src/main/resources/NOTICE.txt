@@ -1,0 +1,38 @@
+SkyBlock Optimizer 0.2.0-beta.1
+An unofficial SkyBlock planning tool for Fabric. Independent of Mojang and Hypixel.
+
+This all wouldn't be possible without the help of these lovely creators.
+
+FrostingShadow, creator of Shard Profits
+Inspired the saved shard grind comparison. SkyOpt reads compatible Shard Profits 0.1.7
+data files using its own implementation. No Shard Profits code or JAR is included.
+
+Moulberry and NotEnoughUpdates contributors
+Inferno facts, items, recipes and Bestiary thresholds. See NEU-LICENSE.txt and EMBER-NOTICE.txt.
+https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO
+
+Campion and SkyShards contributors
+Shard costs, fusion data and attributes. See SKYSHARDS-LICENSE.txt.
+https://github.com/Campionnn/SkyShards
+
+SkyHanni contributors and community map authors
+Trophy fishing locations and map reference. See SKYHANNI-MAP-LICENSE.txt.
+https://github.com/SkyHanniStudios/SkyHanni
+hannibal2 and SkyHanni-REPO contributors, adapted island heights and paths.
+https://github.com/SkyHanniStudios/SkyHanni-REPO/tree/main/constants/island_graphs
+Prismanic_ and contributors, trophy location reports.
+https://hypixel.net/threads/trophy-fish-locations.5881231/
+
+Hypixel SkyBlock Wiki contributors
+Adapted place and encounter facts. Shared under CC BY-NC-SA 3.0.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+https://hypixelskyblock.minecraft.wiki/w/Attributes
+https://hypixelskyblock.minecraft.wiki/w/Bestiary
+https://hypixelskyblock.minecraft.wiki/w/Littlefoot
+https://hypixelskyblock.minecraft.wiki/w/Trophy_Fish
+https://hypixelskyblock.minecraft.wiki/w/Trophy_Frogs
+https://hypixelskyblock.minecraft.wiki/w/The_Forge
+
+Hypixel public Bazaar data
+https://api.hypixel.net/
+Forecasts depend on market depth and assumptions. No purchase or sale is made.
